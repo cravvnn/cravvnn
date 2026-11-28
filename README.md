@@ -24,7 +24,7 @@ I make edits and build tools for cinematics.
   </thead>
   <tbody>
     <tr>
-      <td><strong><a href="https://github.com/cravvnn/deadlock-dolly">Deadlock Dolly</a></strong><br><sub>Deadlock · C++</sub></td>
+      <td><strong><a href="https://github.com/cravvnn/deadlock-dolly">Deadlock Dolly</a></strong><br><sub>Deadlock</sub></td>
       <td>Direct the camera inside local Deadlock replays — shape paths, follow players, animate framing and capture footage.</td>
     </tr>
     <tr>
@@ -40,7 +40,7 @@ I make edits and build tools for cinematics.
       <td>Real-time collaboration in After Effects — sync layers, keyframes and effects with live cursors while media stays local.</td>
     </tr>
     <tr>
-      <td><strong><a href="https://github.com/cravvnn/deadlock-citadelcast">CitadelCast</a></strong><br><sub>Deadlock · WIP</sub></td>
+      <td><strong><a href="https://github.com/cravvnn/deadlock-citadelcast">CitadelCast</a></strong> (WIP)<br><sub>Deadlock</sub></td>
       <td>Camera controls and broadcast tools for live Deadlock matches.</td>
     </tr>
   </tbody>
