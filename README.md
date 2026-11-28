@@ -58,7 +58,7 @@ I make edits and build tools for cinematics.
     </tr>
     <tr>
       <td width="31%"><strong>Community</strong></td>
-      <td width="69%"><a href="https://discord.gg/deadlockediting">Deadlock Editing Discord</a> · <a href="https://cravvnn.link/">cravvnn.link</a></td>
+      <td width="69%"><a href="https://discord.gg/deadlockediting">Deadlock Editing Discord</a></td>
     </tr>
   </tbody>
 </table>
